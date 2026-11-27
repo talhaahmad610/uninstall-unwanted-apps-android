@@ -1,0 +1,31 @@
+[project]
+name = "adbtidy"
+version = "0.1.0"
+description = "No-root Android debloater engine: ADB-only, safe-by-default, fully logged and reversible"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "uninstall-unwanted-apps-android contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.6"]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+adbtidy = "adbtidy.cli:main"
+adbtidy-gui = "adbtidy.ui.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["adbtidy*"]
+
+[tool.setuptools.package-data]
+adbtidy = ["../data/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

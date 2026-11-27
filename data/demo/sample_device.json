@@ -1,0 +1,29 @@
+{
+  "device": {
+    "serial": "SIMULATOR",
+    "brand": "infinix",
+    "manufacturer": "Transsion",
+    "model": "X6833B",
+    "release": "14",
+    "sdk": 34,
+    "state": "device"
+  },
+  "packages": [
+    "com.transsion.magazineservice.hios",
+    "com.transsion.phonemaster",
+    "com.transsion.batterylab",
+    "com.transsion.tecnospot",
+    "com.transsion.filemanagerx",
+    "com.transsion.dirac",
+    "com.transsion.health",
+    "com.android.systemui",
+    "com.android.launcher3",
+    "com.android.gallery3d",
+    "com.google.android.gms",
+    "com.google.android.webview",
+    "com.example.unknownvendor.promo"
+  ],
+  "userPackages": [
+    "com.whatsapp"
+  ]
+}
